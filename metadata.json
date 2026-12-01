@@ -1,0 +1,6 @@
+{
+  "name": "Industrial B2B Command Center",
+  "description": "Turnkey MSME micro-factory planner, dual-channel BOM & team builder, and Amazon Business + IndiaMART sales autopilot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
