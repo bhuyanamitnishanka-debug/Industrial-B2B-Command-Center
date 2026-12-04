@@ -1,4 +1,7 @@
-name: Deploy to GitHub Pages
+- name: Set up Pages
+  uses: actions/configure-pages@v5
+  with:
+    enablement: true
 
 on:
   push:
