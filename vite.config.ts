@@ -4,10 +4,12 @@ import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
 import {VitePWA} from 'vite-plugin-pwa';
-
 export default defineConfig(() => {
   return {
+    base: '/Industrial-B2B-Command-Center/',
     plugins: [
+
+    
       react(),
       tailwindcss(),
       VitePWA({
